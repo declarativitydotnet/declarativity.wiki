@@ -14,7 +14,7 @@ The language environment for BOOM is called [Bloom](http://bloom-lang.org).  Blo
 ## P2
 *The P2 project is complete, and the software no longer supported.  Users interested in an Overlog runtime system should consider using the new [JOL](https://github.com/declarativitydotnet/declarativity/tree/master/lincoln/java/trunk) interpreter, and/or getting in touch with members of the BOOM team.*
 
-The [P2 declarative networking system](http://p2.berkeley.intel-research.net/), and its language, Overlog, are targeted at the development of Internet overlay networks (multicast, distributed hash tables, etc.) and distributed systems protocols (Paxos consensus).  As an example, see the [Overlog code for the Chord distributed hash table](https://github.com/declarativitydotnet/declarativity/blob/master/p2/trunk/doc/chord.olg), which emulates [MIT's C++ implementation](http://hg.pdos.csail.mit.edu/hg/dht) in 50-100x less code.
+The [P2 declarative networking system](http://p2.cs.berkeley.edu), and its language, Overlog, are targeted at the development of Internet overlay networks (multicast, distributed hash tables, etc.) and distributed systems protocols (Paxos consensus).  As an example, see the [Overlog code for the Chord distributed hash table](https://github.com/declarativitydotnet/declarativity/blob/master/p2/trunk/doc/chord.olg), which emulates [MIT's C++ implementation](http://hg.pdos.csail.mit.edu/hg/dht) in 50-100x less code.
 
  * [P2 Troubleshooting](https://github.com/declarativitydotnet/declarativity/wiki/P2-Troubleshooting)
 
