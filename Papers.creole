@@ -1,0 +1,38 @@
+== Research Papers ==
+
+ ''This page is frozen; more papers from the newer BOOM project are [[available here | BoomPapers]]''
+
+ * '''Automating Rendezvous and Proxy Selection in Sensornets'''. David Chu and Joseph M. Hellerstein. ''Proc. IPSN'', San Francisco, 2009. [[PDF | http://db.cs.berkeley.edu/papers/ipsn09-rendezvousproxy.pdf]]
+
+ * '''Compact Implementation of Distributed Inference Algorithms for Network Monitoring'''. Ashima Atul.  MS Thesis, UC Berkeley, March, 2009.  [[PDF | http://www.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-39.pdf]]
+
+ * '''Evita Raced: Metacompilation for Declarative Networks'''.  Tyson Condie, David Chu, Joseph M. Hellerstein, and Petros Maniatis. ''Proceedings of the 34th International Conference on Very Large Data Bases (VLDB)'', Auckland, New Zealand, 2008. [[PDF | http://p2.berkeley.intel-research.net/papers/EvitaRacedVLDB2008.pdf]]
+
+ * '''BFT Protocols Under Fire'''. Atul Singh, Tathagata Das, Petros Maniatis, Peter Druschel, and Timothy Roscoe.  ''Proceedings of the 5th USENIX Symposium on Networked Systems Design and Implementation (NSDI)'', San Francisco, CA, USA, 2008. [[PDF | http://berkeley.intel-research.net/maniatis/publications/NSDI2008BFTSim.pdf]]
+
+ * '''The Design and Implementation of A Declarative Sensor Network System'''.      David Chu, Lucian Popa, Arsalan Tavakoli, Joseph M. Hellerstein, Philip Levis, Scott Shenker, and Ion Stoica.      In ''ACM !SenSys'', 2007. [[PDF | http://db.cs.berkeley.edu/papers/sensys07-dsn.pdf]]
+
+ * '''A Declarative Sensornet Architecture'''.  Arsalan Tavakoli, David Chu, Joseph M. Hellerstein, Philip Levis, and Scott Shenker.  In ''WWSNA'', 2007. [[PDF | http://www.cs.berkeley.edu/~davidchu/papers/TavakoliChuHellersteinLevisShenker-DeclarativeSensornetArch-WWSNA-2007.pdf]]
+     
+ * '''Declarative Networking: Language, Execution and Optimization'''. Boon Thau Loo, Tyson Condie, Minos Garofalakis, David A. Gay,  Joseph M. Hellerstein, Petros Maniatis, Raghu Ramakrishnan, Timothy Roscoe and  Ion Stoica. ''ACM-SIGMOD International Conference on Management of Data'', Chicago, 2006. [[PDF | http://db.cs.berkeley.edu/papers/sigmod06-declar.pdf]]
+
+ * '''Distributed Monitoring and Forensics in Overlay Networks'''. Atul Singh, Petros Maniatis, Timothy Roscoe and Peter Druschel.  ''1st Conference of the European Professional Society for Systems (!EuroSys'06)'', Leuven, Belgium, April, 2006.				  [[PDF | http://p2.berkeley.intel-research.net/papers/EuroSys2006-debugging.pdf]]
+
+ * '''Induced Churn as Shelter from Routing-Table Poisoning'''. Tyson Condie, Varun Kacholia, Sriram Sankararaman, Joseph M. Hellerstein and Petros Maniatis. ''Network and Distributed System Security (NDSS)'', 2006.  [[PDF | http://db.cs.berkeley.edu/papers/ndss06-maelstrom.pdf]]  
+
+ * '''Finally, a Use for Componentized Transport Protocols'''.  Tyson Condie, Joseph M. Hellerstein, Petros Maniatis, Sean Rhea, and Timothy Roscoe. ''!HotNets IV'', 2005.  [[PDF | http://db.cs.berkeley.edu/papers/hotnets2005-components.pdf]]
+
+ * '''Implementing Declarative Overlays''', Boon Thau Loo, Tyson Condie, Joseph M. Hellerstein, Petros Maniatis, Timothy Roscoe, and Ion Stoica. ''Proceedings of the 20th ACM Symposium on Operating Systems Principles (SOSP), October 2005.'' [[PDF | http://db.cs.berkeley.edu/papers/sosp05-p2.pdf]]
+
+ * '''Declarative Routing: Extensible Routing with Declarative Queries''', Boon Thau Loo, Joseph M. Hellerstein, Ion Stoica, and Raghu Ramakrishnan. ''Proceedings of ACM SIGCOMM, August 2005.'' [[PDF | http://db.cs.berkeley.edu/papers/sigcomm05-declarenet.pdf]]
+
+ * '''The Network Oracle.'''  Joseph M. Hellerstein, Vern Paxson,  Larry L. Peterson, Timothy Roscoe, Scott Shenker and David  Wetherall. ''IEEE Data  Eng. Bull.'' 28(1): 3-10, 2005. [[PS | ftp://ftp.research.microsoft.com/pub/debull/A05mar/hellerstein.ps]]
+
+ * '''Customizable Routing with Declarative Queries''' Boon Thau Loo, Joseph M. Hellerstein, and Ion Stoica. ''Proceedings of		HotNets-III, November 2004.'' [[PDF | http://db.cs.berkeley.edu/papers/hotnets04-routing.pdf]]
+
+ * '''A Wakeup Call for Internet Monitoring Systems: The Case for		 Distributed Triggers'''  Ankur Jain and		 Joseph M. Hellerstein and Sylvia Ratnasamy and David		 Wetherall.) ''Proceedings of		 HotNets-III, November 2004.'' [[PDF | http://db.cs.berkeley.edu/papers/hotnets04-wakeup.pdf]]
+
+ * '''Design Considerations for Information Planes'''. Brent Chun, Joseph M. Hellerstein, Ryan Huebsch, Petros Maniatis and Timothy Roscoe. Proc. WORLDS 2004. [[PDF | http://db.cs.berkeley.edu/papers/worlds04-infoplane.pdf]]
+
+ * '''Toward Network Data Independence'''. Joseph M. Hellerstein. ''SIGMOD Record'' 32(3), September, 2003. [[PDF | http://www.acm.org/sigmod/record/issues/0309/B7.hellerstein.pdf]]
+
