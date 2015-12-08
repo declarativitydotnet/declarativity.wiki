@@ -1,5 +1,7 @@
 == I. Building BFS ==
 
+//Note that references to svn on declarativity.org need to be changed to git in this repo!//
+
 1. Fetch and build Stasis, the transactional storage library used by JOL.
 
 {{{
