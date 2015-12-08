@@ -1,0 +1,1 @@
+Declarativity.org hosted pages for a variety of projects.  It was superseded by the [BOOM project](http://boom.cs.berkeley.edu) page.
