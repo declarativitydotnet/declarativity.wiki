@@ -30,7 +30,7 @@ _The DSN project is complete, and the software no longer supported._
 MUNDO is the NSF-funded project on Managing Uncertainty in Networks with Declarative Overlays, led by [Joe Hellerstein](http://db.cs.berkeley.edu/jmh) at Berkeley and [Carlos Guestrin](http://www.cs.cmu.edu/~guestrin) at CMU
 
 ## Resources
- * [Bibliography of Declarative Networking](http://www.declarativity.net/related/)
+ * [Bibliography of Declarative Networking](http://db.cs.berkeley.edu/jmh/declarativity)
 
 ## Acknowledgments
 Work funded in part by grants from the National Science Foundation, the Air Force Office of Scientific Research, and gifts from Microsoft, Yahoo and Intel.
