@@ -1,0 +1,32 @@
+== Managing Uncertainty in Networks with Declarative Overlays ==
+
+=== Abstract ===
+We are entering an Industrial Revolution in the production of information.   Whi
+le in the past data was "handmade" by typing on keyboards, today data is increas
+ingly manufactured by machines: sensors, cameras, software logs, etc.  When harn
+essed in a timely manner, this data can have significant positive impact in many
+ contexts, including early warning and rapid response in natural disasters, air 
+quality monitoring, and improved Internet security. To provide useful informatio
+n in these contexts, computers in multiple locations must coordinate over networ
+ks, because the data is both widely distributed and massive, and cannot be "ware
+housed" at a single location in a timely manner.  Worse, sensor data is typical 
+"noisy" or erroneous in various ways, so statistical methods must be employed to
+ convert the raw "evidence" data into probabilistically reliable information.
+
+In this project we are developing new techniques to integrate statistical infere
+nce methods from AI with overlay network algorithms developed for settings inclu
+ding peer-to-peer, wireless, multicore and cloud computing.
+
+= People = 
+== PIs ==
+ * [[Carlos Guestrin | http://www.cs.cmu.edu/~guestrin]], CMU
+ * [[Joseph M. Hellerstein | http://db.cs.berkeley.edu]], Berkeley
+
+== Students ==
+ * [[Alexandra Meliou | http://www.cs.washington.edu/homes/ameli/]], Berkeley, Ph.D.
+ 2009
+ * [[Daisy Wang | http://www.cs.berkeley.edu/~daisyw]], Berkeley
+
+== Open Source Software ==
+ * [[P2 | https://github.com/declarativitydotnet/p2]] Declarative Networking system
+ * [[More software at CMU | http://select.cs.cmu.edu/code/index.html]]
