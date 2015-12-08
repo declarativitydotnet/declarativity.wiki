@@ -11,6 +11,9 @@ Our newest effort, [BOOM](http://boom.cs.berkeley.edu), is an exploration of how
 
 The language environment for BOOM is called [Bloom](http://bloom-lang.org).  Bloom is based on a fully declarative logic language called Dedalus, which is described in a [technical report](http://www.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-173.html), but is designed to be programmer-friendly.
 
+[Dated instructions for setting up the BOOM File System](https://github.com/declarativitydotnet/declarativity/wiki/BFS-Instructions) described in our [Eurosys '10 paper](http://db.cs.berkeley.edu/papers/eurosys10-boom.pdf).
+
+
 ## P2
 *The P2 project is complete, and the software no longer supported.  Users interested in an Overlog runtime system should consider using the new [JOL](https://github.com/declarativitydotnet/declarativity/tree/master/lincoln/java/trunk) interpreter, and/or getting in touch with members of the BOOM team.*
 
