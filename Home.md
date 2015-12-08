@@ -1,5 +1,5 @@
 # Welcome
-_This page is no longer kept current.  Please refer to the [http://boom.cs.berkeley.edu BOOM project] pages for more recent work._
+_This page is no longer kept current.  Please refer to the [BOOM project](http://boom.cs.berkeley.edu) pages for more recent work._
 
 We design high-level programming languages and runtime systems to make it easy to build complex distributed and parallel programs.
 
@@ -16,9 +16,7 @@ The language environment for BOOM is called [Bloom](http://bloom-lang.org).  Blo
 
 The [P2 declarative networking system](http://p2.berkeley.intel-research.net/), and its language, Overlog, are targeted at the development of Internet overlay networks (multicast, distributed hash tables, etc.) and distributed systems protocols (Paxos consensus).  As an example, see the [Overlog code for the Chord distributed hash table](https://github.com/declarativitydotnet/declarativity/blob/master/p2/trunk/doc/chord.olg), which emulates [MIT's C++ implementation](http://hg.pdos.csail.mit.edu/hg/dht) in 50-100x less code.
 
- * [wiki:Troubleshooting P2 Troubleshooting]
- * [wiki:P2Downloads P2 Downloads]
- * [wiki:FAQ P2 FAQ]
+ * [P2 Troubleshooting](https://github.com/declarativitydotnet/declarativity/wiki/P2-Troubleshooting)
 
 ## DSN
 _The DSN project is complete, and the software no longer supported._
@@ -26,7 +24,7 @@ _The DSN project is complete, and the software no longer supported._
 [DSN](http://db.cs.berkeley.edu/dsn/) and its language, Snlog, are for use in wireless sensor network devices running the [TinyOS](http://www.tinyos.net) operating system.  Snlog makes it easy to program wireless network stacks and distributed applications in an embedded operating system.
 
 ## MUNDO
-[MUNDO] is the NSF-funded project on Managing Uncertainty in Networks with Declarative Overlays, led by [Joe Hellerstein](http://db.cs.berkeley.edu/jmh) at Berkeley and [Carlos Guestrin](http://www.cs.cmu.edu/~guestrin) at CMU
+MUNDO is the NSF-funded project on Managing Uncertainty in Networks with Declarative Overlays, led by [Joe Hellerstein](http://db.cs.berkeley.edu/jmh) at Berkeley and [Carlos Guestrin](http://www.cs.cmu.edu/~guestrin) at CMU
 
 ## Resources
  * [Bibliography of Declarative Networking](http://www.declarativity.net/related/)
