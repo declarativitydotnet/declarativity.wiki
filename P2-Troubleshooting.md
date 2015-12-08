@@ -1,5 +1,5 @@
 ## Troubleshooting
-### P2 on Ubuntu Linux ==
+### P2 on Ubuntu Linux
 
 #### Packages Needed
 
